@@ -1,5 +1,8 @@
 Welcome to the MC-UtilsMod wiki!
 
+# Configuration
+You will find a `mp-utils-config.toml` with configuration options
+
 # Commands
 * `listall` command (op only)
    * Can be used to list all items, entities, blocks etc in your modpack

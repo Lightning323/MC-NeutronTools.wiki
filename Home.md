@@ -4,11 +4,11 @@ Welcome to the MC-UtilsMod wiki!
 You will find a `mp-utils-config.toml` with configuration options
 
 # Commands
-* `listall` command (op only)
+* `neutron listall` command (op only)
    * Can be used to list all items, entities, blocks etc in your modpack
-* `mct` command
+* `neutron creativetabs` command
    * Used to reload creative tabs, or display creative tab internal names
-* `crash` and `overload` (op only)
+* `neutron crash` and `neutron overload` (op only)
    * Only visible when configured in the configuration toml file, crashes or overloads the game. (for testing purposes only).
 
 # Modifying Creative mode tabs

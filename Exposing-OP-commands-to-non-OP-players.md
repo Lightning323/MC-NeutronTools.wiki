@@ -1,4 +1,4 @@
-You can expose OP commands for non OP players to use in the config.
+You can expose OP commands for non-OP players.
 * command is what you want to expose
 * keyword is the keyword non OP players use (`neutron exposed <keyword>`)
 * allowArguments is if you want to allow non OP players to pass in additional arguments (`kill <player>` for instance)

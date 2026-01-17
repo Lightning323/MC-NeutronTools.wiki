@@ -17,11 +17,7 @@ Creating or configuring a custom tab, is done through JSON through a Resource pa
 The first thing you want to do is, create a new, empty resource pack. To save you some time, you can also download the SKELETON packs below with all the base files already created.
 
 #### Downloads:
-[1.18](https://cdn.firstdarkdev.xyz/curse/mct/dl/skeleton_pack_v2.zip)
-
-[1.19 - 1.19.2](https://cdn.firstdarkdev.xyz/curse/mct/dl/skeleton_pack_19_v3.zip)
-
-[1.19.3+](https://cdn.firstdarkdev.xyz/curse/mct/dl/skeleton_pack_193_v2.zip)
+[1.19.3+](https://github.com/Lightning323/MC-NeutronTools/blob/main/wiki/skeleton_pack_1.19.zip)
 
 Inside your resource pack, you will need the following folder layout:
 

@@ -32,7 +32,8 @@ Inside your resource pack, you will need the following folder layout:
             |-- lang
                 |-- en_us.json
             |-- neutron
-                |-- my_tab.json
+                |-- new_tabs
+                    |-- my_tab.json
     |-- pack.mcmeta
 ``` 
 
@@ -42,7 +43,7 @@ Inside your resource pack, you will need the following folder layout:
 ---
 
 ### Creating your first tab
-To create a new creative tab, create a file inside the `neutron` folder. You can call this `whateveryouwant.json`. This file will tell the mod how to configure the creative tab.
+To create a new creative tab, create a file inside the `neutron/new_tabs` directory. You can call this `whateveryouwant.json`. This file will tell the mod how to configure the creative tab.
 
 You will also need a lang file inside the `lang` folder. For this example, we will use `en_us.json` which is the english version of the tab names.
 

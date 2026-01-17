@@ -97,14 +97,3 @@ Since V1.1, you can now override the name of an item in a custom tag. To do this
 ```
 customName: \"Your Custom Name Here\"
 ```
-
----
-
-### More examples
-
-Here you can download a couple of pre-made packs, to see how they work and make your own from them.
-
-* [Disable Brewing](https://cdn.firstdarkdev.xyz/curse/mct/dl/disable_brewing.zip) -> Disables the Brewing Tab
-* [Disable Brewing (1.19+)](https://cdn.firstdarkdev.xyz/curse/mct/dl/disable_brewing_v2.zip) -> (For 1.19+) Disables the Brewing Tab
-* [Amended (1.18+)](https://modrinth.com/resourcepack/amended) -> A community made pack that brings the 1.19.3/1.20 inventory to older versions
-* [Dev Pack (1.19+)](https://cdn.firstdarkdev.xyz/curse/mct/dl/devpack.zip) -> (For 1.19+) This is the test resource pack we use while developing the mod

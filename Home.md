@@ -1,7 +1,7 @@
-Welcome to the MC-UtilsMod wiki!
+Welcome to the Neutron Tools wiki!
 
 # Configuration
-You will find a `mp-utils-config.toml` with configuration options
+You will find a `neutron-tools-config.toml` with configuration options
 
 # Commands
 * `neutron listall` command (op only)

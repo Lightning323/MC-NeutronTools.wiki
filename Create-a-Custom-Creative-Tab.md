@@ -91,8 +91,7 @@ Explanation:
 ---
 
 ### Changing the name of an item
-
-Since V1.1, you can now override the name of an item in a custom tag. To do this, add the following to your NBT tag:
+You can  override the name of an item in a custom tag. To do this, add the following to your NBT tag:
 
 ```
 customName: \"Your Custom Name Here\"

@@ -31,7 +31,7 @@ Inside your resource pack, you will need the following folder layout:
         |-- minecraft
             |-- lang
                 |-- en_us.json
-            |-- morecreativetabs
+            |-- neutron
                 |-- my_tab.json
     |-- pack.mcmeta
 ``` 
@@ -42,7 +42,7 @@ Inside your resource pack, you will need the following folder layout:
 ---
 
 ### Creating your first tab
-To create a new creative tab, create a file inside the `morecreativetabs` folder. You can call this `whateveryouwant.json`. This file will tell the mod how to configure the creative tab.
+To create a new creative tab, create a file inside the `neutron` folder. You can call this `whateveryouwant.json`. This file will tell the mod how to configure the creative tab.
 
 You will also need a lang file inside the `lang` folder. For this example, we will use `en_us.json` which is the english version of the tab names.
 
@@ -79,7 +79,7 @@ Explanation:
 | Item/Variable              | Purpose                                                                                                                                                                                     |
 |----------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | "tab_enabled"              | Should this custom tab be loaded by the mod                                                                                                                                                 |
-| "tab_name"                 | The translation key used in the `lang` file. For example: `lighting_tab`. This will be prefixed with `morecreativetabs.` So `lighting_tab` will become `morecreativetabs.lighting_tab`      |
+| "tab_name"                 | The translation key used in the `lang` file. For example: `lighting_tab`. This will be prefixed with `neutron.` So `lighting_tab` will become `neutron.lighting_tab`      |
 | "tab_stack"                | The registry name and optional NBT of the item to use as the tab icon. See example above |                                                                                                   |
 |                            |                                                                                                                                                                                             |
 | "tab_items"                | This contains a reference to all the items contained in the tab                                                                                                                             |

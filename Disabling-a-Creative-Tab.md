@@ -16,9 +16,8 @@ This will completely remove the tab from the inventory, and all other tabs will 
 
 Items from disabled tabs still show up in the Search Tab.
 
-!!! danger
-The only tab that cannot be disabled for safety reasons, is the "Survival Inventory" tab and Custom Creative Tabs.
-!!!
+> [!WARNING]
+> The only tab that cannot be disabled for safety reasons, is the "Survival Inventory" tab and Custom Creative Tabs.
 
 ***
 
@@ -26,6 +25,6 @@ The only tab that cannot be disabled for safety reasons, is the "Survival Invent
 
 Finding the name of the tab you wish to disable is simple.
 
-While in the game, execute the command `/mct showTabNames true`. When opening your creative inventory, you will see the tiles of the tab changed. This is the value you put inside the disabled tabs file.
+While in the game, execute the command `/neutron creativetabs showTabNames true`. When opening your creative inventory, you will see the tiles of the tab changed. This is the value you put inside the disabled tabs file.
 
-To enable the normal titles again, simply do `/mct showTabNames false`.
+To enable the normal titles again, simply do `/neutron creativetabs showTabNames false`.

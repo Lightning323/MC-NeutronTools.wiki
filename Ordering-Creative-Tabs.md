@@ -1,10 +1,10 @@
 To do this, you need to create a file named `ordered_tabs.json`.
 
 ### Example Layout
-
+You can use language keys or resource IDs to identify the tabs
 ```json
 {
-  "tabs": ["redstone", "combat", "minecraft:ingredients", "neutron.test_tab",  "existing"]
+  "tabs": ["redstone", "combat", "minecraft:ingredients", "neutron.test_tab", "itemGroup.foodAndDrink",  "existing"]
 }
 ```
 

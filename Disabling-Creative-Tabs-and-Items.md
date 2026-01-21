@@ -32,7 +32,7 @@ To enable the normal titles again, simply do `/neutron creativetabs showTabNames
 
 # Disabling a item from all creative tabs
 We can create a disabled_items.json to blacklist an item from all creative tabs. For example, if we wanted to blacklist all bamboo from the creative tabs, we could do it as follows: 
-```
+```json
 {
   "items": [
     "minecraft:bamboo",

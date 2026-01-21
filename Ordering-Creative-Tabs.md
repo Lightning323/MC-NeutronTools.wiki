@@ -1,5 +1,7 @@
 To do this, you need to create a file named `ordered_tabs.json`.
 
+# This feature is not available yet
+
 ### Example Layout
 
 ```json

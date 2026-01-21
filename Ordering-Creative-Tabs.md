@@ -4,7 +4,7 @@ To do this, you need to create a file named `ordered_tabs.json`.
 
 ```json
 {
-  "tabs": ["neutron.test_tab", "itemredstone", "combat", "building_blocks", "hotbar", "search", "existing"]
+  "tabs": ["redstone", "combat", "minecraft:ingredients", "neutron.test_tab",  "existing"]
 }
 ```
 

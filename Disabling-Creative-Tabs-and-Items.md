@@ -7,7 +7,7 @@ An example of a disabled tab file would look like this:
 
 ```json
 {
-  "disabled_tabs": ["itemGroup.redstone", "itemGroup.spawnEggs"]
+  "tabs": ["itemGroup.redstone", "itemGroup.spawnEggs"]
 }
 ```
 

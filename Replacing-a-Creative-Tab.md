@@ -1,20 +1,12 @@
 This feature allows you to replace an existing Creative Tab, with your own custom one. This is an alternative to disabling a tab.
 
-||| First Steps
-* To get started, run `/mct showTabNames true` to display the internal names of the tabs.
+# First Steps
+* To get started, run `/neutron nameMode translation_key` or `/neutron nameMode resource_location` to display the internal names of the tabs.
 * Open your inventory, and click the tab you wish to replace.
-* The name will now be shown as `itemGroup.modName` or `building_blocks` for vanilla tabs.
+* You can see the internal name of the tab, we can use it to replace it with our new tab
 
-!!! danger
-When naming the file, replace all instances of `.` with `_`, and replace all capital letters with lower-case letters.
 
-For example, if the tab shows `itemGroup.modName`, it becomes `itemgroup_modname`
-!!!
-
-Now, inside your resource pack, create a file named `name_from_before.json`. 
-
-For Example: `building_blocks.json` or `itemgroup_modname.json`
-|||
+Now, inside your resource pack, create a new tab named `neutron/yourTab.json`. 
 
 ---
 
@@ -26,7 +18,7 @@ In this example, we replace the `Building Blocks` tab, with a custom one.
 {
   "tab_enabled": true,
   "tab_name": "building_new",
-  "replace": true,
+  "replace_tab": "minecraft:building_blocks",
   "tab_stack": { "name": "minecraft:torch" },
   "tab_items": [
     {
@@ -53,7 +45,7 @@ In this example, we replace the `Building Blocks` tab, with a custom one, while 
 {
   "tab_enabled": true,
   "tab_name": "building_new",
-  "replace": true,
+  "replace_tab": "minecraft:building_blocks",
   "tab_stack": { "name": "minecraft:torch" },
   "tab_items": [
     {
@@ -80,16 +72,8 @@ The catch here, is the addition of this:
 This entry, is a custom entry that tells the mod, that it should add back all the items of the original tab, along with the custom items
 
 
-!!! danger Notice
-
-Please note that the following tabs cannot be replaced:
+> [!WARNING]
+> Please note that the following tabs cannot be replaced:
 
 * Survival Inventory
 * Search
-!!!
-
----
-
-### Other Examples
-
-* [Amended (1.18+)](https://modrinth.com/resourcepack/amended) -> A community made pack that brings the 1.19.3/1.20 inventory to older versions

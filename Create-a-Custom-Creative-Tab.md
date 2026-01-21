@@ -57,7 +57,8 @@ Below is a sample config file, with an explanation at the bottom:
       "nbt": "{BlockStateTag: {level:\"10\"}}"
     },
     {
-      "name": "minecraft:torch"
+      "name": "minecraft:torch",
+      "hide_old_tab": true
     },
     {
       "name": "minecraft:soul_torch",
@@ -66,8 +67,17 @@ Below is a sample config file, with an explanation at the bottom:
     {
       "name": "minecraft:candle"
     }
+  ],
+  "matches_to_add": [
+    {
+      "hide_old_tab": true,
+      "tags": [
+        "minecraft:logs"
+      ]
+    }
   ]
 }
+
 
 ```
 

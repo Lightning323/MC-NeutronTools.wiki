@@ -20,35 +20,40 @@ A match accepts tags, name regex or both. A tag match will only match to an item
           "name": "minecraft:grass_block"
         },
         {
-          "name": "minecraft:oak_log"
+          "name": "minecraft:diamond_pickaxe",
+          "hide_old_tab": true
         },
         {
           "name": "minecraft:soul_torch",
           "nbt": "{customName: \"Oi Govener!\"}"
-        }
-      ],
-      "items_to_remove": [
-        "minecraft:redstone",
-        "minecraft:redstone_torch"
-      ],
-      "matches_to_add": [
+        },
         {
-          "name_regex": "minecraft:.*soul.*"
+          "name": "minecraft:torch"
+        },
+        {
+          "match_name": "minecraft:.*soul.*"
         },
         {
           "hide_old_tab": true,
-          "name_regex": ".*red.*",
+          "match_name": ".*red.*",
+          "match_tags": [
+            "minecraft:wool"
+          ]
         },
         {
           "hide_old_tab": true,
-          "tags": [
+          "match_name": ".*m.*",
+          "match_tags": [
             "minecraft:logs"
           ]
         }
       ],
-      "matches_to_remove": [
+      "items_to_remove": [
         {
-          "name_regex": "minecraft:redstone*"
+          "name": "minecraft:redstone"
+        },
+        {
+          "match_name": "minecraft:redstone.*"
         }
       ]
     }

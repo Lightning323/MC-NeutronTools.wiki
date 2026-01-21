@@ -13,7 +13,7 @@ Create a file named `tab_items.json` or create a file under `neutron/tab_items/`
 
 # Example:
 
-```
+```json
 {
   "tabs": [
     {

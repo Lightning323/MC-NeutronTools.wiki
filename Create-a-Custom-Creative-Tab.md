@@ -65,19 +65,17 @@ Below is a sample config file, with an explanation at the bottom:
       "nbt": "{customName: \"Oi Govener!\"}"
     },
     {
-      "name": "minecraft:candle"
-    }
-  ],
-  "matches_to_add": [
-    {
       "hide_old_tab": true,
-      "tags": [
+      "match_tags": [
         "minecraft:logs"
       ]
+    },
+    {
+      "name": "minecraft:candle",
+      "hide_old_tab": true
     }
   ]
 }
-
 
 ```
 
@@ -91,7 +89,6 @@ Explanation:
 | **"name"** | The registry name of the item (format `modid:itemname`). Can be found in-game using **F3 + H** or looking at an item with **F3** active.                            |
 | **"hide_old_tab"** | *(Optional)* When enabled, the item is removed from its original tab and only shown in the custom tab.                                                              |
 | **"nbt"** | *(Optional)* Allows you to set specific NBT values (like custom names or enchantments) on an item inside the tab.                                                   |
-| **"matches_to_add"** | *(Optional)* Allows adding many items at once by matching against **Regex** patterns or **Tags**.                                                                   |
 
 > [!WARNING]
 > "tab_enabled", "tab_name", "tab_stack" and "tab_items" must always be present, or the file will not load

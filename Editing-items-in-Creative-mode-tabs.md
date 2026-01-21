@@ -1,5 +1,4 @@
-Create a file named `tab_items.json` (under the `neutron` resourcepack directory that the other files go to), and you can specify what items to add or remove in a specific tab
-
+Create a file named `tab_items.json` or create a file under `neutron/tab_items/` if you want to specify more than one file.
 
 | Key | Description |
 | -------- | -------- |

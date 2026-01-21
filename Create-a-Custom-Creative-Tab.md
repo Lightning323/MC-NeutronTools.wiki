@@ -82,17 +82,16 @@ Below is a sample config file, with an explanation at the bottom:
 ```
 
 Explanation:
-
-| Item/Variable              | Purpose                                                                                                                                                                                     |
-|----------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| "tab_enabled"              | Should this custom tab be loaded by the mod                                                                                                                                                 |
-| "tab_name"                 | The translation key used in the `lang` file. For example: `lighting_tab`. This will be prefixed with `neutron.` So `lighting_tab` will become `neutron.lighting_tab`      |
-| "tab_stack"                | The registry name and optional NBT of the item to use as the tab icon. See example above |                                                                                                   |
-|                            |                                                                                                                                                                                             |
-| "tab_items"                | This contains a reference to all the items contained in the tab                                                                                                                             |
-| "name"                     | The registry name of the item to use as the tab icon. This must always be in format `modid:itemname`. You can find this by dropping an item on the ground and looking at it, with F3 active |
-| "hide_old_tab" -> Optional | When present and enabled, the item will be removed from its original tab, and only be shown in the custom tab                                                                               |
-| "nbt" -> Optional          | Pretty self explanatory, but this allows you to set NBT values on an item inside the tab                                                                                                    |
+| Item / Variable        | Purpose                                                                                                                                                             |
+|------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **"tab_enabled"** | Boolean determining if this custom tab should be loaded by the mod.                                                                                                 |
+| **"tab_name"** | The translation key for the `lang` file. Example: `lighting_tab`. Automatically prefixed to become `neutron.lighting_tab`.                                          |
+| **"tab_stack"** | The registry name and optional NBT of the item to use as the tab icon.                                                                                              |
+| **"tab_items"** | A list containing references to all specific items to be included in the tab.                                                                                      |
+| **"name"** | The registry name of the item (format `modid:itemname`). Can be found in-game using **F3 + H** or looking at an item with **F3** active.                            |
+| **"hide_old_tab"** | *(Optional)* When enabled, the item is removed from its original tab and only shown in the custom tab.                                                              |
+| **"nbt"** | *(Optional)* Allows you to set specific NBT values (like custom names or enchantments) on an item inside the tab.                                                   |
+| **"matches_to_add"** | *(Optional)* Allows adding many items at once by matching against **Regex** patterns or **Tags**.                                                                   |
 
 > [!WARNING]
 > "tab_enabled", "tab_name", "tab_stack" and "tab_items" must always be present, or the file will not load

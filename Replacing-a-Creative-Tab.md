@@ -38,8 +38,9 @@ This setting, replaces the `Building Blocks` tab with the content of this one. I
 ---
 
 ### Example layout of a Replaced Tab, With Existing and Custom Items
-
 In this example, we replace the `Building Blocks` tab, with a custom one, while still keeping the old items, and adding some of our own.
+> [!NOTE]
+> The "Existing" entry also supports index. We can specify the index to tell neutron where to put the existing items in the tab.
 
 ```json
 {

@@ -10,6 +10,7 @@ Create a file named `tab_items.json` or create a file under `neutron/tab_items/`
 | `match_name`  | Match against all items with regex (Makes this entry a match) |
 | `match_tags`  | Match against all tags (Makes this entry a match) (When used together, match_name and match_tags are matched only if all matches intersect) |
 | `match_tab`  | Match all items in a creative tab (takes its original state before modifications) |
+| `index`  | The position of the new items, (If index is negative, the items will be placed relative to the end of the tab contents) |
 
 # Example:
 

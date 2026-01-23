@@ -5,10 +5,11 @@ Create a file named `tab_items.json` or create a file under `neutron/tab_items/`
 | -------- | -------- |
 | `hide_old_tab`  | is a property that allows you to decide if an item should be removed from all other tabs |
 | `name`  | specify the name of the item |
+| `names`  | specify the names of multiple items (String list instead of string). Useful for adding items in bulk |
 | `nbt`  | NBT data for the item |
 | `match_name`  | Match against all items with regex (Makes this entry a match) |
 | `match_tags`  | Match against all tags (Makes this entry a match) (When used together, match_name and match_tags are matched only if all matches intersect) |
-
+| `match_tab`  | Match all items in a creative tab (takes its original state before modifications) |
 
 # Example:
 
@@ -19,9 +20,6 @@ Create a file named `tab_items.json` or create a file under `neutron/tab_items/`
       "tab_name": "itemGroup.redstone",
       "items_to_add": [
         {
-          "name": "minecraft:grass_block"
-        },
-        {
           "name": "minecraft:diamond_pickaxe",
           "hide_old_tab": true
         },
@@ -31,6 +29,9 @@ Create a file named `tab_items.json` or create a file under `neutron/tab_items/`
         },
         {
           "name": "minecraft:torch"
+        },
+        {
+          "match_tab": "minecraft:combat"
         },
         {
           "match_name": "minecraft:.*soul.*"

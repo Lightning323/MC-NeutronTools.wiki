@@ -60,3 +60,6 @@ We can create a disabled_items.json to blacklist an item from all creative tabs.
 
 > [!NOTE]
 > By default, the config is set to disable all items marked in the JEI blacklist as hidden from creative tabs as well, You can disable this in the configs.
+
+> [!WARNING]
+> If JEI is installed, some items may still be visible in search unless you add them to the JEI blacklist.

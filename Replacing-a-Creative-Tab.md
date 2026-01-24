@@ -56,6 +56,11 @@ In this example, we replace the `Building Blocks` tab, with a custom one, while 
     {
       "name": "existing"
     }
+  ],
+  "items_to_remove": [
+    {
+      "name": "minecraft:torch"
+    },
   ]
 }
 ```

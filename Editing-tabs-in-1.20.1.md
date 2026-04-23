@@ -1,6 +1,7 @@
+# Editing items in a creative tab
 Create a file named `tab_items.json` or create a file under `neutron/tab_items/` if you want to specify more than one file.
 
-# Addition / removal entries
+## Addition / removal entries
 | Key | Description |
 | -------- | -------- |
 | `hide_old_tab`  | is a property that allows you to decide if an item should be removed from all other tabs |
@@ -12,7 +13,7 @@ Create a file named `tab_items.json` or create a file under `neutron/tab_items/`
 | `match_tab`  | Match all items in a creative tab (takes its original state before modifications) |
 | `index`  | The position of the new items, (If index is negative, the items will be placed relative to the end of the tab contents) |
 
-# Example:
+## Example:
 
 ```json
 {

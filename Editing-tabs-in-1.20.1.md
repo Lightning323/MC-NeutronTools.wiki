@@ -69,7 +69,7 @@ Create a file named `tab_items.json` or create a file under `neutron/tab_items/`
 
 This feature allows you to replace an existing Creative Tab, with your own custom one. This is an alternative to disabling a tab.
 
-# First Steps
+# Replacing a creative tab
 * To get started, run `/neutron nameMode translation_key` or `/neutron nameMode resource_location` to display the internal names of the tabs.
 * Open your inventory, and click the tab you wish to replace.
 * You can see the internal name of the tab, we can use it to replace it with our new tab

@@ -7,7 +7,7 @@ An example of a disabled tab file would look like this:
 
 ```json
 {
-  "tabs": ["itemGroup.redstone", "itemGroup.spawnEggs"]
+  "disabled_tabs": ["itemGroup.redstone", "itemGroup.spawnEggs"]
 }
 ```
 
@@ -34,7 +34,7 @@ To enable the normal titles again, simply do `/neutron creativetabs showTabNames
 We can create a disabled_items.json to blacklist an item from all creative tabs. For example, if we wanted to blacklist all bamboo from the creative tabs, we could do it as follows: 
 ```json
 {
-  "items": [
+  "disabled_items": [
     "minecraft:bamboo",
     "minecraft:bamboo_block",
     "minecraft:bamboo_button",

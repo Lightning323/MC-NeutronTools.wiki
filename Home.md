@@ -4,7 +4,7 @@ Welcome to the Neutron Tools wiki!
 You will find a `neutron-tools-config.toml` with configuration options
 
 # Commands
-* `neutron listall` command (op only)
+* `neutron generate` command (op only)
    * Can be used to list all items, entities, blocks etc in your modpack
 * `neutron creativetabs` command
    * Used to reload creative tabs, or display creative tab internal names

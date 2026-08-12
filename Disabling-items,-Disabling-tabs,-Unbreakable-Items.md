@@ -3,7 +3,7 @@
 We can create a disabled_items.json to blacklist an item. For example, if we wanted to blacklist all bamboo from the creative tabs, we could do it as follows: 
 ```json
 {
-  "disabled_items": [
+  "items": [
     "minecraft:bamboo",
     "minecraft:bamboo_block",
     "minecraft:bamboo_button",
@@ -26,6 +26,14 @@ We can create a disabled_items.json to blacklist an item. For example, if we wan
   ]
 }
 ```
+
+# Unbreakable items
+The JSON format is the same, put all item ids into `unbreakable_items.json`
+
+# Reloading
+Using `/reload` will reload
+* disabled items
+* unbreakable items
 
 > [!NOTE]
 > By default, the config is set to disable all items marked in the JEI blacklist as hidden from creative tabs as well, You can disable this in the configs.

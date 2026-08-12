@@ -1,4 +1,4 @@
-* Minecraft 1.20.1
+* Minecraft [[1.20.1]]
   * [[Frontend Setup]]
   * [[Backend API]]
     * [[Authentication Spec]]

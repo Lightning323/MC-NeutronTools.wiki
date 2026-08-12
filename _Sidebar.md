@@ -1,4 +1,4 @@
-### Minecraft [[1.20.1]]
+### Minecraft 1.20.1
   * [[1.20.1: Create a Custom Creative Tab]]
   * [[1.20.1: Disabling creative items and tabs]]
   * [[1.20.1: Editing tabs]]

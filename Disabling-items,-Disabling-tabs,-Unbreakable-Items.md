@@ -27,6 +27,9 @@ We can create a disabled_items.json to blacklist an item. For example, if we wan
 }
 ```
 
+> [!NOTE]
+> By default, the config is set to disable all items marked in the JEI blacklist as hidden from creative tabs as well, You can disable this in the configs.
+
 # Unbreakable items
 The JSON format is the same, put all item ids into `unbreakable_items.json`
 
@@ -35,8 +38,7 @@ Using `/reload` will reload
 * disabled items
 * unbreakable items
 
-> [!NOTE]
-> By default, the config is set to disable all items marked in the JEI blacklist as hidden from creative tabs as well, You can disable this in the configs.
+
 
 
 # Disabling a creative tab

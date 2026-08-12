@@ -1,5 +1,5 @@
-* [[Architecture Overview]]
+* [[Minecraft 1.20.1]]
   * [[Frontend Setup]]
   * [[Backend API]]
     * [[Authentication Spec]]
-* [[Deployment]]
+* [[Minecraft 1.21.1]]

@@ -1,9 +1,9 @@
 Welcome to the Neutron Tools wiki!
 
-# Configuration
-You will find a `neutron-tools-config.toml` with configuration options
+# Configuration (1.21.1)
+All config files are in the `configs/neutrontools` directory in your minecraft instance
 
-# Commands
+# Commands (1.21.1)
 * `neutron generate` command (op only)
    * Can be used to list all items, entities, blocks etc in your modpack
 * `neutron creativetabs` command

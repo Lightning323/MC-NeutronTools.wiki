@@ -9,3 +9,4 @@
   * [[1.21.1: Editing and creating tabs]]
   * [[1.21.1: Global Resource Datapacks]]
   * [[Ordering Creative Tabs]]
+  * [[1.21.1: Hiding and disabling Keybindings]]

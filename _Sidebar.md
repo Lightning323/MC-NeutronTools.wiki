@@ -5,7 +5,7 @@
   * [[Ordering Creative Tabs]]
 
 ### Minecraft 1.21.1
-  * [[1.21.1 Disabling items, Disabling tabs, Unbreakable Items]]
+  * [[1.21.1 Editing items, Disabling items and Disabling tabs]]
   * [[1.21.1: Editing and creating tabs]]
   * [[1.21.1: Global Resource Datapacks]]
   * [[Ordering Creative Tabs]]

@@ -10,3 +10,4 @@
   * [[1.21.1: Global Resource Datapacks]]
   * [[Ordering Creative Tabs]]
   * [[1.21.1: Hiding and disabling Keybindings]]
+  * [[1.21.1 Custom Item & Block Registry]]
